@@ -1,3 +1,7 @@
+# venv
+.venv/
+venv/
+
 # Python
 __pycache__/
 *.pyc
@@ -17,8 +21,3 @@ __pycache__/
 .vscode/
 .idea/
 .DS_Store
-
-# venv
-.venv/
-venv/
-.venv
